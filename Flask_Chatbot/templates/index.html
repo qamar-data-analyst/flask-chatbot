@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>AI Chatbot</title>
+
+    <!-- Load CSS File -->
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="chat-container">
+
+        <h1>LangChain Flask Chatbot</h1>
+
+        <div id="chat-box">
+
+            <p>Welcome to AI Chatbot</p>
+
+        </div>
+
+        <div class="input-area">
+
+            <input
+                type="text"
+                id="user-input"
+                placeholder="Type your message here">
+
+            <button id="send-btn">
+
+                Send
+
+            </button>
+
+        </div>
+
+    </div>
+<!-- Load JavaScript File -->
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>

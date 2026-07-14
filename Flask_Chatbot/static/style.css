@@ -1,0 +1,89 @@
+/* ==================================================
+   File Name : style.css
+   Purpose   : Chatbot Styling
+================================================== */
+
+/* Page Styling */
+body {
+
+    /* Font */
+    font-family: Arial, sans-serif;
+
+    /* Background Color */
+    background-color: #f4f4f4;
+
+    /* Remove Default Margin */
+    margin: 0;
+
+    /* Center Content */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* Full Screen Height */
+    height: 100vh;
+}
+
+
+/* Main Chat Container */
+.chat-container {
+
+    width: 700px;
+
+    background: white;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+}
+
+
+/* Heading */
+h1 {
+
+    text-align: center;
+}
+
+
+/* Chat Box */
+#chat-box {
+
+    height: 300px;
+
+    border: 1px solid gray;
+
+    padding: 10px;
+
+    overflow-y: auto;
+
+    margin-bottom: 15px;
+}
+
+
+/* Input Area */
+.input-area {
+
+    display: flex;
+
+    gap: 10px;
+}
+
+
+/* User Input */
+#user-input {
+
+    flex: 1;
+
+    padding: 10px;
+}
+
+
+/* Send Button */
+button {
+
+    padding: 10px 20px;
+
+    cursor: pointer;
+}
